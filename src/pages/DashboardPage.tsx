@@ -1,9 +1,11 @@
 import { Link } from "react-router-dom";
 import { FileText, Upload, BarChart } from "lucide-react";
+import { MockModeBanner } from "../components/MockModeBanner";
 
 export const DashboardPage = () => {
   return (
     <div className="min-h-screen bg-gray-50">
+      <MockModeBanner />
       <div className="container mx-auto px-4 py-8">
         <h1 className="text-4xl font-bold text-gray-900 mb-8">Dashboard</h1>
 

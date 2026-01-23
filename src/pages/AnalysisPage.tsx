@@ -2,6 +2,7 @@ import { useState } from "react";
 import { BarChart3, TrendingUp, AlertCircle } from "lucide-react";
 import { StudentView, RecruiterView } from "../features/parser";
 import { useLatestAnalysis } from "../hooks";
+import { MockModeBanner } from "../components/MockModeBanner";
 
 type TabType = "student" | "recruiter";
 
@@ -56,6 +57,7 @@ export const AnalysisPage = () => {
 
   return (
     <div className="min-h-screen bg-gray-50">
+      <MockModeBanner />
       <div className="container mx-auto px-4 py-8">
         {/* Header */}
         <div className="mb-8">
